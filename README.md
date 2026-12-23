@@ -99,7 +99,7 @@ Through this assignment, I gained practical experience in:
 Python-Fundamentals-Assignment-03/
 │
 ├── Python_Assignment_3.ipynb
-├──Python_Assignment_3_Professional_Documentation
+├── Python_Assignment_3_Professional_Documentation
 └── README.md
 ```
 
